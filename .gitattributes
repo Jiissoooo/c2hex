@@ -1,0 +1,7 @@
+# 命令行脚本使用 CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+# 二进制文件
+*.exe binary
+*.dll binary
+*.ico binary
