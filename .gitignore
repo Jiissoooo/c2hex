@@ -5,6 +5,8 @@ test/
 *.hex
 *.bin
 *.ihx
+*.hex
+.arm2hex_build/
 .c2hex_build/
 
 # 临时文件
@@ -13,12 +15,9 @@ test/
 Thumbs.db
 desktop.ini
 
-# SDCC 中间文件（若直接在工程目录编译）
-*.asm
+# 编译中间文件（若直接在工程目录编译）
 *.lst
 *.map
-*.mem
-*.rel
-*.rst
-*.sym
-*.lk
+*.elf
+*.o
+*.d

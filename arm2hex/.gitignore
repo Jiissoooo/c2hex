@@ -1,0 +1,22 @@
+# 构建与测试产物
+output/
+cache/
+test/
+*.hex
+*.bin
+*.ihx
+.arm2hex_build/
+.c2hex_build/
+
+# 临时文件
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+
+# 编译中间文件（若直接在工程目录编译）
+*.lst
+*.map
+*.elf
+*.o
+*.d

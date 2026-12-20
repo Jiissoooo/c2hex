@@ -1,0 +1,24 @@
+# 构建与测试产物
+output/
+cache/
+test/
+*.hex
+*.bin
+*.ihx
+.c2hex_build/
+
+# 临时文件
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+
+# SDCC 中间文件（若直接在工程目录编译）
+*.asm
+*.lst
+*.map
+*.mem
+*.rel
+*.rst
+*.sym
+*.lk
